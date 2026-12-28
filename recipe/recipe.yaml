@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: net-ssh
-  version: "8.3.0"
+  version: "8.3.1"
   ruby_min: "3.3"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://rubygems.org/downloads/${{ name }}-${{ version }}.gem
-  sha256: f7cad4db2219cac8c45a5125193b00a9ecc01202b434b646079661f30a438617
+  sha256: 4b17221e8c2e17714389261657d0638f8caed497db7326049462ebd73d13f46d
 
 build:
   number: 0
